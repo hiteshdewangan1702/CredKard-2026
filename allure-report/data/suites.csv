@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"This testcases is to validate CredKart website  user login","5427","test_Credkart_login_002","testCases","2026-01-31","broken","2026-01-31","Test_User_Profile","test_Credkart_User_Profile_001","",""
+"This testcases is to validate CredKart website user registration","2567","test_Credkart_registration_003","testCases","2026-01-31","passed","2026-01-31","Test_User_Profile","test_Credkart_User_Profile_001","",""
+"This testcases is to validate CredKart website title","885","test_verify_Credkart_url_001","testCases","2026-01-31","passed","2026-01-31","Test_User_Profile","test_Credkart_User_Profile_001","",""
+"This testcases is to validate CredKart website user login","19543","test_Credkart_login_excel_ddt_004","testCases","2026-01-31","passed","2026-01-31","Test_User_Profile","test_Credkart_Login_Excel_002","",""
